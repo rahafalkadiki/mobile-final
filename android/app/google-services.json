@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "105669413194",
+    "project_id": "mobile-final-39fe8",
+    "storage_bucket": "mobile-final-39fe8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:105669413194:android:27d68a8ff01422818359b3",
+        "android_client_info": {
+          "package_name": "com.example.brew_bean"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "105669413194-njku2gsb4g81ggoq54snti12h7m2qlkg.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD7GUif9XveYIiJF48ttZ9HxCnGxOLdEck"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "105669413194-njku2gsb4g81ggoq54snti12h7m2qlkg.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "105669413194-7d4vceljo8i4e4l0ad5q2s5lj5m2oopf.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.brewBean"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
